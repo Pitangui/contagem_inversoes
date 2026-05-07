@@ -39,8 +39,9 @@ def sortandcount(lista):
     return lista_final, total_inversoes
 
 # ✅ EXEMPLO DE USO 
-lista = [2, 4, 1, 3, 5]
+lista = [5, 4, 3, 2, 1]
 ordenada, inversoes = sortandcount(lista)
 
+print(f"Lista original: {lista}")
 print("Lista ordenada:", ordenada)
 print("Número de inversões:", inversoes)

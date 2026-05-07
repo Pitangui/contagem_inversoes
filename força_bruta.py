@@ -13,7 +13,7 @@ def contar_inversoes_simples(ranking):
     return numero_de_inversoes
 
 # Exemplo de uso
-meu_ranking = [3, 1, 2, 5, 4]
+meu_ranking = [5, 4, 3, 2, 1]
 
 print(f"Ranking: {meu_ranking}")
 
